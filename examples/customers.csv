@@ -1,0 +1,3 @@
+order_id,customer_name,phone,email,city,expected_amount,status
+SYN-001,Synthetic Customer One,+213555000001,one@example.invalid,Test City,3500,delivered
+SYN-002,Synthetic Customer Two,+213555000002,two@example.invalid,Test Town,1200,returned
